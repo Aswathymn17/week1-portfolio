@@ -1,0 +1,9 @@
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .burger { display: block; }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}

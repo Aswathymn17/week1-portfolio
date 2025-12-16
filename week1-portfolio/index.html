@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Professional Portfolio Website">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe | Frontend Developer</title>
+
+    <link rel="stylesheet" href="CSS/variables.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+</head>
+<body>
+<!-- Navigation Bar -->
+<header class="header">
+    <nav class="navbar">
+        <div class="logo">JD</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#portfolio">Contact</a></li>
+        </ul>
+
+        <button class="burger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+</header>
+
+<main>
+
+<!-- Short Info -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>John Doe</h1>
+        <p>Full Stack Developer • Code Architect • Innovation Driver        </p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="#portfolio" class="btn-outline">Contact</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <div class="about-grid">
+        <img src="images/profile.jpg" alt="Profile Photo">
+        <div>
+            <p>
+                With 5 years of experience as a Full Stack Developer, I bring a balance of technical expertise and creative problem-solving. From crafting intuitive user interfaces to engineering robust backend systems, I enjoy turning ideas into functional, impactful applications.
+            </p>
+            <p>
+                My journey has been defined by curiosity, adaptability, and a drive to continuously learn and innovate in the ever-evolving tech landscape.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section bg-light">
+    <h2>Core Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-card">JavaScript (ES6+)</div>
+<div class="skill-card">TypeScript</div>
+<div class="skill-card">React.js</div>
+<div class="skill-card">Node.js & Express</div>
+<div class="skill-card">RESTful APIs</div>
+<div class="skill-card">GraphQL</div>
+<div class="skill-card">MongoDB</div>
+<div class="skill-card">PostgreSQL / MySQL</div>
+<div class="skill-card">JWT/OAuth</div>
+<div class="skill-card">Git/GitHub</div>
+<div class="skill-card">CI/CD Pipelines</div>
+<div class="skill-card">Docker & Kubernetes</div>
+<div class="skill-card">AWS</div>
+<div class="skill-card">Testing</div>
+<div class="skill-card">Agile & Scrum </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section bg-light">
+    <h2>Featured Projects</h2>
+
+    <div class="project-grid">
+        <article class="project-card">
+            <img src="images/ecommerce.png" alt="E-Commerce Storefront">
+            <h3>E‑Commerce Storefront</h3>
+            <p>A modern online shop with product listings, shopping cart, and checkout flow — built using React, Node.js, and MongoDB.</p>
+        </article>
+    
+
+        <article class="project-card">
+            <img src="images/dashboard.png" alt="Social Media Dashboard">
+            <h3>Social Media Dashboard</h3>
+            <p>Interactive dashboard showing posts, analytics, and notifications — designed with Flexbox/Grid and powered by REST APIs.</p>
+        </article>
+    
+
+        <article class="project-card">
+            <img src="images/portfiloweb.png" alt="Portfolio Website">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio showcasing skills, projects, and contact form — responsive design with accessibility best practices.</p>
+        </article>
+    
+    </div>
+</section>
+<!-- Contact Section -->
+<section id="portfolio" class="section bg-dark">
+    <h2>Contact Me</h2>
+
+    <div class="portfolio-info">
+        <form class="contact-form" id="contactForm" >
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name"
+                       required minlength="3">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com"
+                       required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          rows="5"
+                          placeholder="Write your message..."
+                          required minlength="10"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+            <p class="success-message" id="successMessage">
+                ✅ Thank you! Your message has been sent successfully.
+            </p>
+        </form>
+
+        <div class="social-links">
+            <a href="#" aria-label="LinkedIn">
+                <img src="images/ICON/linkedin.png" alt="LinkedIn">
+            </a>
+            <a href="#" aria-label="Facebook">
+                <img src="images/ICON/facebook.png" alt="Facebook">
+            </a>
+            <a href="#" aria-label="GitHub">
+                <img src="images/ICON/github.png" alt="GitHub">
+            </a>
+        </div>
+    </div>
+</section>
+
+
+</main>
+
+<footer class="footer">
+    <p>© 2025 John Doe. Professional Portfolio.</p>
+</footer>
+
+<script src="JS/navigation.js"></script>
+<script src="JS/validation.js"></script>
+</body>
+</html>
