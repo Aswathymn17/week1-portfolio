@@ -16,5 +16,5 @@ A fully responsive and accessible personal portfolio website built using HTML5, 
 2. Open `index.html` in a browser
 
 ## Author
-Aswathy
+Aswathy M N
 

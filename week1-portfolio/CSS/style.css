@@ -30,10 +30,13 @@ img { max-width: 100%; border-radius: var(--radius); }
     display: flex;
     gap: 1.5rem;
     list-style: none;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
     
 }
 .nav-links :hover{
-    color: lightskyblue;
+    color: white;
+    background-color: #2563eb;
 }
 
 .nav-links a {
@@ -84,6 +87,7 @@ img { max-width: 100%; border-radius: var(--radius); }
     gap: 2rem;
 }
 
+
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -112,6 +116,7 @@ img { max-width: 100%; border-radius: var(--radius); }
     padding: 1rem;
     border-radius: var(--radius);
     transition: transform 0.3s;
+    font-size: small;
 }
 
 .project-card:hover { transform: translateY(-8px); }
